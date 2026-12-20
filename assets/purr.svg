@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="120" viewBox="0 0 440 120">
+  <title>Мур-р-рдж одобрен! Кот доволен.</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .heart { animation: float 2s steps(8) infinite alternate }
+      .small { animation-delay: -1.5s }
+    }
+    @keyframes float { to { transform: translateY(-4px) } }
+  </style>
+  <rect width="440" height="120" rx="16" fill="#28234e"/>
+  <g transform="translate(39 37) scale(2.5)" shape-rendering="crispEdges">
+    <g fill="#ff827c">
+      <path class="heart" d="M14-7h3v1h1v-1h3v1h1v3h-1v1h-1v1h-1v1h-1v1h-1V0h-1v-1h-1v-1h-1v-1h-1v-3h1z"/>
+      <path class="heart small" d="M-8 7h2v1h1V7h2v3h-1v1h-1v1h-1v-1h-1v-1h-1zM37 1h2v1h1V1h2v3h-1v1h-1v1h-1V5h-1V4h-1z"/>
+    </g>
+    <path fill="#100e25" d="M1 0h3v2h3v2h2v2h3v2h10V6h3V4h2V2h3V0h3v17h2v8h-3v3h-4v3H5v-3H0v-3h-2v-9h3z"/>
+    <path fill="#9e619a" d="M3 5h2v2h2v2h2v2H3zM31 5h-2v2h-2v2h-2v2h6z"/>
+    <path fill="#ffd47c" d="M6 17h5v2h2v2h-2v-2H6v2H4v-2h2zM23 17h5v2h2v2h-2v-2h-5v2h-2v-2h2z"/>
+    <path fill="#ff8d8a" d="M15 22h4v1h-1v1h-2v-1h-1zM3 23h5v2H3zM26 23h5v2h-5z"/>
+    <path fill="#ff755f" d="M5 30h23v3H5z"/>
+    <path fill="#ffbf70" d="M15 31h4v2h-4z"/>
+  </g>
+  <text x="169" y="54" fill="#fff5e3" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="bold">Мур-р-рдж одобрен!</text>
+  <text x="170" y="84" fill="#ffbc85" font-family="monospace" font-size="16">$ git purr --force</text>
+</svg>
